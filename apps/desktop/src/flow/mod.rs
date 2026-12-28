@@ -1,0 +1,20 @@
+//! Feature coordinators: request shaping, I/O and response routing outside drawing code.
+pub mod agents;
+pub(crate) mod baselines;
+pub(crate) mod branch;
+pub(crate) mod bridge;
+pub mod discussions;
+pub(crate) mod focus;
+pub(crate) mod git_import;
+pub mod lab;
+pub mod library;
+pub(crate) mod memory;
+pub(crate) mod meter;
+pub(crate) mod methods;
+pub mod models;
+pub mod reader;
+pub mod research;
+pub(crate) mod scholar;
+pub mod tools;
+pub(crate) mod trail;
+pub mod writing;

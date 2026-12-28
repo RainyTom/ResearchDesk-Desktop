@@ -1,0 +1,27 @@
+//! Shared chrome. Feature panels delegate I/O to their corresponding flows.
+pub mod approval;
+pub(crate) mod baseline;
+pub(crate) mod brand;
+pub(crate) mod conversation;
+pub mod diff;
+pub mod editor;
+pub(crate) mod extensions;
+pub(crate) mod folder_icons;
+pub(crate) mod git_import;
+pub(crate) mod ides;
+pub mod kit;
+pub mod lab;
+pub mod library;
+pub(crate) mod model_menu;
+pub mod models;
+pub(crate) mod paired;
+pub mod reader;
+pub mod research;
+pub(crate) mod settings;
+pub mod shell;
+pub mod source;
+pub(crate) mod splash;
+pub(crate) mod terminal;
+pub mod theme;
+mod welcome;
+pub mod writing;

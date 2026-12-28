@@ -1,0 +1,11 @@
+[package]
+name = "rd-research"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+rd-core.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+yaml-edit.workspace = true

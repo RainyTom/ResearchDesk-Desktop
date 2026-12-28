@@ -1,0 +1,46 @@
+[package]
+name = "research-desk"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+rd-core.workspace = true
+rd-platform.workspace = true
+rd-store.workspace = true
+rd-models.workspace = true
+rd-lab.workspace = true
+rd-library.workspace = true
+rd-reader.workspace = true
+rd-research.workspace = true
+rd-writing.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+uuid.workspace = true
+egui = { workspace = true, features = ["experimental"] }
+vt100.workspace = true
+egui-phosphor.workspace = true
+egui_extras = { workspace = true, features = ["syntect"] }
+eframe.workspace = true
+rfd.workspace = true
+similar.workspace = true
+syntect.workspace = true
+image.workspace = true
+resvg.workspace = true
+pulldown-cmark.workspace = true
+time.workspace = true
+anyhow.workspace = true
+hex.workspace = true
+sha2.workspace = true
+regex.workspace = true
+url.workspace = true
+notify.workspace = true
+csv.workspace = true
+reqwest.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+junction.workspace = true
+xtask.workspace = true
