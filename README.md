@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center"><strong>从 Auto Research 回到 Vibe Research</strong></p>
-<p align="center">Agent 推进，人校准 · 本地知识库 · 证据链 · 研究上下文 · 可追溯实验</p>
+<p align="center">Agent 推进，你校准 · 本地知识库 · 证据链 · 研究上下文 · 可追溯实验</p>
 
 <p align="center">
   <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest/download/ResearchDesk-win-x64.zip"><img src="https://img.shields.io/badge/download-Windows%20x64%20v0.1.0-0B776B?style=flat-square" alt="Download Windows x64 v0.1.0"></a>
@@ -16,17 +16,17 @@
   <a href="https://github.com/RainyTom/ResearchDesk-Desktop/issues">反馈问题</a>
 </p>
 
-ResearchDesk 不是把一个课题丢给 Agent 等它交一篇报告。它把本地知识库、论文原文、论文关系、研究上下文、实验记录与写作放进同一个 Windows 原生工作区：**Agent 主动推进，人补充与纠偏，所有判断都能回到来源。**
+ResearchDesk 不是把一个课题丢给 Agent 等它交一篇报告。它把本地知识库、论文原文、论文关系、研究上下文、实验记录与写作放进同一个 Windows 原生工作区：**Agent 主动推进，你补充与纠偏，所有判断都能回到来源。**
 
-这就是 Vibe Research：研究不是一次性生成的结果，而是一份由人和 Agent 持续维护、可以修改也可以质疑的上下文。
+这就是 Vibe Research：研究不是一次性生成的结果，而是一份由你和 Agent 持续维护、可以修改也可以质疑的上下文。
 
 ## 层级架构
 
-<img src="assets/showcase/architecture-editorial.png" alt="研舟 ResearchDesk 分层架构：交互层，Library 知识库与证据，Research 研究与推进，共享来源与版本，能力与存储层" width="100%">
+<img src="assets/showcase/architecture-overview.png" alt="研舟 ResearchDesk 界面与架构：Library 的 Evidence Search 与 Research 的 Research Context" width="100%">
 
 | 层 | 负责什么 | 主要模块 |
 |---|---|---|
-| 交互层 | Agent 主导推进，人随时补充判断、修正方向 | Library / Research 视图、对话、图谱编辑、审阅与批准、修订记录 |
+| 交互层 | Agent 主导推进，你随时补充判断、修正方向 | Library / Research 视图、对话、图谱编辑、审阅与批准、修订记录 |
 | Library | 把本地知识库变成可检索、可回查的证据层 | Markdown 知识库、Evidence Search、对照阅读、Paper Universe、Citation 跳转 |
 | Research | 把一个问题推进到可验证的结论 | Research Context、Research Agent、研究历程、实验树与运行记录、Writing |
 | 能力层 | 提供模型、解析、运行与导出能力 | 本地 GGUF / 本地服务 / 云端模型、PDF 解析、受控进程、快照、Pandoc / XeLaTeX、外部应用 |
@@ -70,15 +70,15 @@ Citations 视图只回答引用关系：左侧查看本文引用了谁，右侧�
 <img src="assets/showcase/citations.png" alt="HNSW 的本地参考文献和引用论文，带 PDF 页码" width="100%">
 </details>
 
-## Research：Agent 推进，人校准
+## Research：Agent 推进，你校准
 
-<img src="assets/showcase/collaboration-editorial.png" alt="研舟 ResearchDesk 研究循环：Agent 推进，人校准；每次修订写回同一个 Research Context" width="100%">
+<img src="assets/showcase/research-loop.png" alt="研舟 ResearchDesk 研究循环：Agent 推进，你校准；每次修订写回同一个 Research Context" width="100%">
 
-**Agent 是研究的主要推进者。** 它读本地资料与论文原文，整理 Research Context，提出可证伪的假设、实验或代码改动，分析失败和指标，再起草笔记与章节。人的领域判断在关键处进入：补充目标、指出证据缺口、修正方向、在运行或外发前确认范围。人的反馈会进入下一轮 Research Context，而不是留在一条聊天记录里。
+**Agent 是研究的主要推进者。** 它读本地资料与论文原文，整理 Research Context，提出可证伪的假设、实验或代码改动，分析失败和指标，再起草笔记与章节。你的领域判断在关键处进入：补充目标、指出证据缺口、修正方向、在运行或外发前确认范围。你的反馈会进入下一轮 Research Context，而不是留在一条聊天记录里。
 
 ### Research Context：课题的活记忆
 
-一个课题可以从雏形开始，不必先填完所有问题、方案和指标。**Research Context** 把当前方向、文献依据、固定参数、数据切分、评测口径和人的反馈放在同一条持续更新的上下文里。
+一个课题可以从雏形开始，不必先填完所有问题、方案和指标。**Research Context** 把当前方向、文献依据、固定参数、数据切分、评测口径和你的反馈放在同一条持续更新的上下文里。
 
 - 方向是暂定的：在脉络图上 `Pin`、`Exclude`、修改解读或补充研究重点，确认后按课题生效。
 - 有证据时可以重开路线：例如先排除 ACORN，后续出现反证再把它恢复为重点；上一版可以恢复到预览，再通过一次明确的点击应用。
@@ -95,11 +95,11 @@ Citations 视图只回答引用关系：左侧查看本文引用了谁，右侧�
 
 ### Research Agent、研究历程与实验
 
-- **Research Agent**：对话中区分作者原文证据、AI 解读与人的批注；多篇论文给出类型化关系，方向变更和文件修改先生成可审阅的提案。
-- **研究历程**：记录问题、失败点、人的干预和下一步判断，不把一次失败当成供品式结论。
-- **Lab**：实验树保留父节点、源码快照、运行环境和协议，区分本地验证与远端正式；非零退出不产生“有效结果”。失败运行保留日志和退出码，可以记录人工转向条件。
+- **Research Agent**：对话中区分作者原文证据、AI 解读与你的批注；多篇论文给出类型化关系，方向变更和文件修改先生成可审阅的提案。
+- **研究历程**：记录问题、失败点、你的干预和下一步判断，不把一次失败当成供品式结论。
+- **Lab**：实验树保留父节点、源码快照、运行环境和协议，区分本地验证与远端正式；非零退出不产生“有效结果”。失败运行保留日志和退出码，可以记录你的转向条件。
 
-<img src="assets/showcase/trajectory.png" alt="Agent 研究历程：失败原因、下一步验证条件和人的转向入口" width="100%">
+<img src="assets/showcase/trajectory.png" alt="Agent 研究历程：失败原因、下一步验证条件和你的转向入口" width="100%">
 
 ### Writing
 
