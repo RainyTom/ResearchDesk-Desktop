@@ -22,7 +22,7 @@ ResearchDesk 不是把一个课题丢给 Agent 等它交一篇报告。它把本
 
 ## 层级架构
 
-<img src="assets/showcase/architecture.png" alt="研舟 ResearchDesk 分层架构：交互层，Library 知识库与证据，Research 研究与推进，共享来源与版本，能力与存储层" width="100%">
+<img src="assets/showcase/architecture-editorial.png" alt="研舟 ResearchDesk 分层架构：交互层，Library 知识库与证据，Research 研究与推进，共享来源与版本，能力与存储层" width="100%">
 
 | 层 | 负责什么 | 主要模块 |
 |---|---|---|
@@ -72,7 +72,7 @@ Citations 视图只回答引用关系：左侧查看本文引用了谁，右侧�
 
 ## Research：Agent 推进，人校准
 
-<img src="assets/showcase/collaboration.png" alt="研舟 ResearchDesk 研究循环：Agent 推进，人校准；每次修订写回同一个 Research Context" width="100%">
+<img src="assets/showcase/collaboration-editorial.png" alt="研舟 ResearchDesk 研究循环：Agent 推进，人校准；每次修订写回同一个 Research Context" width="100%">
 
 **Agent 是研究的主要推进者。** 它读本地资料与论文原文，整理 Research Context，提出可证伪的假设、实验或代码改动，分析失败和指标，再起草笔记与章节。人的领域判断在关键处进入：补充目标、指出证据缺口、修正方向、在运行或外发前确认范围。人的反馈会进入下一轮 Research Context，而不是留在一条聊天记录里。
 
