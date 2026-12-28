@@ -1,11 +1,17 @@
-<p align="center">
-  <img src="assets/showcase/hero.png" alt="研舟 ResearchDesk：从 Auto Research 到 Vibe Research" width="100%">
-</p>
+<h1 align="center">
+  <img src="assets/showcase/logo.png" width="40" height="40" alt="研舟 ResearchDesk logo"> 研舟 · ResearchDesk
+</h1>
 
-<h1 align="center">研舟 · ResearchDesk</h1>
-<p align="center"><strong>从 Auto Research 到 Vibe Research：Agent 推进，人校准，研究上下文持续生长。</strong></p>
+<p align="center"><strong>从 Auto Research 回到 Vibe Research</strong></p>
+<p align="center">Agent 推进，人校准 · 本地知识库 · 证据链 · 研究上下文 · 可追溯实验</p>
+
 <p align="center">
-  <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest/download/ResearchDesk-win-x64.zip"><strong>下载 Windows x64 版</strong></a> ·
+  <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest/download/ResearchDesk-win-x64.zip"><img src="https://img.shields.io/badge/download-Windows%20x64%20v0.1.0-0B776B?style=flat-square" alt="Download Windows x64 v0.1.0"></a>
+  <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest"><img src="https://img.shields.io/github/v/release/RainyTom/ResearchDesk-Desktop?style=flat-square&color=163A56" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/built%20with-Rust%20%C2%B7%20egui-536B7F?style=flat-square" alt="Built with Rust and egui">
+</p>
+<p align="center">
+  <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest/download/ResearchDesk-win-x64.zip"><b>下载 Windows x64 版</b></a> ·
   <a href="https://github.com/RainyTom/ResearchDesk-Desktop/releases/latest">版本与校验值</a> ·
   <a href="https://github.com/RainyTom/ResearchDesk-Desktop/issues">反馈问题</a>
 </p>
